@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clear Painting | Color that transforms your space</title>
+  <meta name="description" content="Residential and commercial painting with carefully crafted finishes, color guidance, and a team that takes care of every detail.">
+  <meta name="theme-color" content="#f7f4ed">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Clear Painting, home">
+      <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="brand-name" data-brand>Clear Painting</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#servicios">Services</a>
+      <a href="#proyectos">Projects</a>
+      <a href="#contacto">Contact</a>
+    </nav>
+    <a class="button button-small header-cta" href="#contacto">Request a quote <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Residential and commercial painting</p>
+        <h1>A little color.<br><em>A world</em> of change.</h1>
+        <p class="hero-description">We transform your spaces with flawless finishes, quality materials, and a team that treats every detail as if it were their own home.</p>
+        <div class="hero-actions">
+          <a class="button" href="#contacto">Let's talk about your project <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#proyectos">See our work <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-proof">
+          <div class="proof-stars" aria-label="Cinco estrellas">★★★★★</div>
+          <p>A finish you can see.<br><strong>Service you can trust.</strong></p>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img id="hero-image" src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&amp;fit=crop&amp;w=1400&amp;q=85" alt="Painter applying a fresh finish to a wall" fetchpriority="high">
+        <div class="hero-note"><span class="note-icon" aria-hidden="true">✳</span><span>Your space,<br><strong>in a new light.</strong></span></div>
+        <span class="hero-caption">Color designed to be lived in</span>
+      </div>
+      <div class="hero-stamp" aria-hidden="true">MADE<br>WITH<br>CARE</div>
+    </section>
+
+    <section class="trust-strip" aria-label="What sets us apart">
+      <div><span class="strip-number">01</span><span>Clear estimates</span></div>
+      <div><span class="strip-number">02</span><span>Protected spaces</span></div>
+      <div><span class="strip-number">03</span><span>Long-lasting finishes</span></div>
+      <div><span class="strip-number">04</span><span>Care from start to finish</span></div>
+    </section>
+
+    <section class="services section-wrap" id="servicios">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">We make it easy</p>
+          <h2>Great work.<br><em>An even better experience.</em></h2>
+        </div>
+        <p class="section-intro">From choosing the first color to the final coat, we make sure the process is just as enjoyable as the result.</p>
+      </div>
+      <div class="service-grid" id="service-list" aria-live="polite"></div>
+    </section>
+
+    <section class="projects section-wrap" id="proyectos">
+      <div class="section-heading projects-heading">
+        <div>
+          <p class="eyebrow">Before, during, after</p>
+          <h2>Spaces with<br><em>a new story.</em></h2>
+        </div>
+        <p class="section-intro">Every project starts with listening and ends with a place that feels different. The initial photos and projects are examples—replace them with your own work from the admin panel.</p>
+      </div>
+      <div class="project-grid" id="project-list" aria-live="polite"></div>
+    </section>
+
+    <section class="contact-section" id="contacto">
+      <div class="contact-inner section-wrap">
+        <div class="contact-copy">
+          <p class="eyebrow eyebrow-light">Your next space starts here</p>
+          <h2>Tell us what<br>you'd like to <em>change.</em></h2>
+          <p>Leave us your details and an idea of what you have in mind. We'll get in touch to talk about your project.</p>
+          <div class="contact-details">
+            <a id="contact-phone-link" href="tel:+15550102020"><span class="detail-icon" aria-hidden="true">↗</span><span id="contact-phone">+1 (555) 010-2020</span></a>
+            <a id="contact-email-link" href="mailto:hola@pinturaclara.com"><span class="detail-icon" aria-hidden="true">✉</span><span id="contact-email">hola@pinturaclara.com</span></a>
+            <a id="contact-instagram-link" href="#" target="_blank" rel="noopener noreferrer" hidden><span class="detail-icon" aria-hidden="true">◎</span><span>Instagram</span></a>
+            <p><span class="detail-icon" aria-hidden="true">⌖</span><span id="contact-area">Your city and nearby areas</span></p>
+          </div>
+          <p class="contact-disclaimer">The email and phone number shown here are examples. Update them from the admin panel before publishing.</p>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <p class="form-kicker">Let's make something beautiful</p>
+          <label for="visitor-name">Your name</label>
+          <input id="visitor-name" name="name" type="text" placeholder="What should we call you?" autocomplete="name" required>
+          <label for="visitor-email">Your email</label>
+          <input id="visitor-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+          <label for="visitor-phone">Phone <span>(optional)</span></label>
+          <input id="visitor-phone" name="phone" type="tel" placeholder="How can we reach you?" autocomplete="tel">
+          <label for="visitor-message">Tell us a little about your project</label>
+          <textarea id="visitor-message" name="message" rows="3" placeholder="Which space would you like to refresh?" required></textarea>
+          <button class="button button-submit" type="submit">Prepare my inquiry <span aria-hidden="true">↗</span></button>
+          <p class="form-note" id="form-note">Your email app will open with the message ready to send.</p>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#inicio" aria-label="Clear Painting, home">
+      <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="brand-name" data-brand>Clear Painting</span>
+    </a>
+    <p>A great color can change your day.</p>
+    <div class="footer-right"><span>© <span id="current-year"></span> <span data-brand>Clear Painting</span></span><button class="admin-trigger" id="open-admin" type="button">Team access</button></div>
+  </footer>
+
+  <dialog class="admin-dialog" id="admin-dialog" aria-labelledby="admin-title">
+    <button class="dialog-close" id="close-admin" type="button" aria-label="Close panel">×</button>
+    <div class="admin-login" id="admin-login">
+      <p class="eyebrow">Local administration</p>
+      <h2 id="admin-title">Team dashboard</h2>
+      <p class="admin-explainer" id="login-explainer">Log in to edit this website in your browser.</p>
+      <form id="admin-access-form">
+        <label for="admin-user">Username</label>
+        <input id="admin-user" name="username" type="text" autocomplete="username" required>
+        <label for="admin-password">Password</label>
+        <input id="admin-password" name="password" type="password" autocomplete="current-password" required minlength="6">
+        <label for="admin-password-confirm" id="admin-password-confirm-label" hidden>Confirm password</label>
+        <input id="admin-password-confirm" name="passwordConfirm" type="password" autocomplete="new-password" minlength="6" hidden>
+        <button class="button admin-submit" id="admin-access-submit" type="submit">Log in to dashboard <span aria-hidden="true">↗</span></button>
+        <p class="form-status" id="login-status" role="status" aria-live="polite"></p>
+      </form>
+      <p class="admin-warning">This access is stored only in this browser: it is not a secure account and is not shared across devices. Do not publish sensitive information here.</p>
+    </div>
+    <div class="admin-editor" id="admin-editor" hidden>
+      <div class="admin-topline"><div><p class="eyebrow">Local administration</p><h2>Edit website</h2></div><button class="text-link logout-button" id="admin-logout" type="button">Log out</button></div>
+      <p class="admin-explainer">Changes are saved in this browser and are not synced across devices.</p>
+      <form id="contact-settings-form" class="settings-form">
+        <h3>Contact information</h3>
+        <label for="setting-brand">Company name</label>
+        <input id="setting-brand" name="brand" type="text" maxlength="60" required>
+        <div class="settings-row">
+          <div><label for="setting-email">Contact email</label><input id="setting-email" name="email" type="email" required></div>
+          <div><label for="setting-phone">Phone</label><input id="setting-phone" name="phone" type="tel" required></div>
+        </div>
+        <label for="setting-area">Service area</label>
+        <input id="setting-area" name="area" type="text" maxlength="100" required>
+        <label for="setting-instagram">Instagram link <span>(optional)</span></label>
+        <input id="setting-instagram" name="instagram" type="url" placeholder="https://instagram.com/tu-cuenta">
+        <button class="button admin-submit" type="submit">Save information <span aria-hidden="true">↗</span></button>
+        <p class="form-status" id="settings-status" role="status" aria-live="polite"></p>
+      </form>
+      <form id="credentials-form" class="settings-form">
+        <h3>Change login details</h3>
+        <p class="admin-explainer">Enter your current password to confirm the change. Leave the new password blank if you only want to change your username.</p>
+        <label for="current-admin-password">Current password</label>
+        <input id="current-admin-password" name="currentPassword" type="password" autocomplete="current-password" required>
+        <label for="new-admin-user">New username</label>
+        <input id="new-admin-user" name="username" type="text" autocomplete="username" required>
+        <label for="new-admin-password">New password <span>(optional, at least 6 characters)</span></label>
+        <input id="new-admin-password" name="newPassword" type="password" autocomplete="new-password" minlength="6">
+        <label for="confirm-admin-password">Confirm new password</label>
+        <input id="confirm-admin-password" name="passwordConfirm" type="password" autocomplete="new-password" minlength="6">
+        <button class="button admin-submit" type="submit">Save login details <span aria-hidden="true">↗</span></button>
+        <p class="form-status" id="credentials-status" role="status" aria-live="polite"></p>
+      </form>
+      <form id="service-form" class="settings-form">
+        <h3>Manage services</h3>
+        <p class="admin-explainer">Add services to the website or remove ones you no longer offer.</p>
+        <label for="service-title">Service name</label>
+        <input id="service-title" name="title" type="text" maxlength="70" placeholder="e.g. Cabinet painting" required>
+        <label for="service-category">Short label</label>
+        <input id="service-category" name="category" type="text" maxlength="50" placeholder="e.g. THE FINISHING TOUCH" required>
+        <label for="service-description">Description</label>
+        <textarea id="service-description" name="description" rows="3" maxlength="300" placeholder="Describe what this service includes." required></textarea>
+        <button class="button admin-submit" type="submit">Add service <span aria-hidden="true">↗</span></button>
+        <p class="form-status" id="service-status" role="status" aria-live="polite"></p>
+        <h4 class="manage-projects-heading">Current services</h4>
+        <div class="manage-projects" id="manage-services"></div>
+      </form>
+      <form id="hero-image-form" class="settings-form">
+        <h3>Main page image</h3>
+        <p class="admin-explainer">Replace the large photo at the top of the website. The image is compressed automatically and saved in this browser.</p>
+        <div class="manage-project-row">
+          <img class="manage-project-thumb" id="hero-image-preview" src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&amp;fit=crop&amp;w=1400&amp;q=85" alt="Current main page image">
+          <div class="manage-project-info"><span>Current main page image</span><small>Shown in the home page banner</small></div>
+        </div>
+        <label for="hero-image-file">Choose a new photo <span>(JPG, PNG, or WebP; compressed automatically)</span></label>
+        <input id="hero-image-file" name="image" type="file" accept="image/jpeg,image/png,image/webp" required>
+        <button class="button admin-submit" type="submit">Update main image <span aria-hidden="true">↗</span></button>
+        <p class="form-status" id="hero-image-status" role="status" aria-live="polite"></p>
+      </form>
+      <form id="project-form" class="settings-form project-form">
+        <h3>Add a project</h3>
+        <p class="admin-explainer">Add a photo of your work to the gallery. It will be compressed automatically when uploaded; you can replace or remove it later.</p>
+        <label for="project-title">Project name</label>
+        <input id="project-title" name="title" type="text" maxlength="70" placeholder="e.g. Warm-toned living room" required>
+        <label for="project-category">Type of work</label>
+        <input id="project-category" name="category" type="text" maxlength="50" placeholder="e.g. Residential interior" required>
+        <label for="project-image">Photo <span>(JPG, PNG, or WebP; compressed automatically)</span></label>
+        <input id="project-image" name="image" type="file" accept="image/jpeg,image/png,image/webp" required>
+        <button class="button admin-submit" type="submit">Add project <span aria-hidden="true">↗</span></button>
+        <p class="form-status" id="project-status" role="status" aria-live="polite"></p>
+        <h4 class="manage-projects-heading">Gallery photos</h4>
+        <div class="manage-projects" id="manage-projects"></div>
+      </form>
+    </div>
+  </dialog>
+
+  <script src="js/app.js"></script>
+</body>
+
+</html>
