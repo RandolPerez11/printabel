@@ -10,7 +10,7 @@ const MAX_IMAGE_DIMENSION = 1600;
 
 const defaultContact = {
   brand: 'Clear Painting',
-  email: 'temastian.jal@gamail.com',
+  email: 'temastian.jal@gmail.com',
   phone: '+1 (555) 010-2020',
   area: 'Your city and nearby areas',
   instagram: '',
